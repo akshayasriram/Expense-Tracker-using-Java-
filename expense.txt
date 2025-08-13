@@ -1,0 +1,10 @@
+250.0,Food,Pizza night with friends
+1200.0,Shopping,New headphones
+80.0,Transport,Bus ticket
+560.0,Groceries,Weekly veg shopping
+150.0,cinema night with cousins, Entertainment
+75.0,Transport,Auto ride to college
+999.0,Electronics,Portable Bluetooth speaker
+320.0,Food,Coffee date with friends
+45.0,Transport,Metro card refill
+2000.0,Rent,Shared apartment rent
